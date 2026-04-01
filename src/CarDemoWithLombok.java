@@ -1,8 +1,8 @@
 public class CarDemoWithLombok {
     public static void main(String[] args) {
 
-        CarWithLombok CarWithLombok1 = new CarWithLombok("GLC", "Mercedes", 2023, 200000, "silver", 3);
-        CarWithLombok CarWithLombok2 = new CarWithLombok("GLC", "Mercedes", 2023, 200000, "silver", 3);
+        CarWithLombok CarWithLombok1 = new CarWithLombok("Model S", "Tesla", 2022, 80000, "Red", 5);
+        CarWithLombok CarWithLombok2 = new CarWithLombok("Civic", "Honda", 2020, 25000, "Blue", 10);
 
         System.out.println(CarWithLombok1);
         System.out.println(CarWithLombok2);
